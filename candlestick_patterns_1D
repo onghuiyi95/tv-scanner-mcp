@@ -1,0 +1,177 @@
+   const b = {
+            abandoned_baby_bearish: {
+                name: "Abandoned Baby - Bearish",
+                logoId: "abandoned-baby-bearish"
+            },
+            abandoned_baby_bullish: {
+                name: "Abandoned Baby - Bullish",
+                logoId: "abandoned-baby-bullish"
+            },
+            dark_cloud_cover_bearish: {
+                name: "Dark Cloud Cover - Bearish",
+                logoId: "dark-cloud-cover-bearish"
+            },
+            doji: {
+                name: "Doji",
+                logoId: "doji"
+            },
+            doji_star_bearish: {
+                name: "Doji Star - Bearish",
+                logoId: "doji-star-bearish"
+            },
+            doji_star_bullish: {
+                name: "Doji Star - Bullish",
+                logoId: "doji-star-bullish"
+            },
+            downside_tasuki_gap_bearish: {
+                name: "Downside Tasuki Gap - Bearish",
+                logoId: "downside-tasuki-gap-bearish"
+            },
+            dragonfly_doji_bullish: {
+                name: "Dragonfly Doji - Bullish",
+                logoId: "dragonfly-doji"
+            },
+            engulfing_bearish: {
+                name: "Engulfing - Bearish",
+                logoId: "bearish-engulfing"
+            },
+            engulfing_bullish: {
+                name: "Engulfing - Bullish",
+                logoId: "bullish-engulfing"
+            },
+            evening_doji_star_bearish: {
+                name: "Evening Doji Star - Bearish",
+                logoId: "evening-doji-star-bearish"
+            },
+            evening_star_bearish: {
+                name: "Evening Star - Bearish",
+                logoId: "evening-star"
+            },
+            falling_three_methods_bearish: {
+                name: "Falling Three Methods - Bearish",
+                logoId: "falling-three-methods-bearish"
+            },
+            falling_window_bearish: {
+                name: "Falling Window - Bearish",
+                logoId: "falling-window-bearish"
+            },
+            gravestone_doji_bearish: {
+                name: "Gravestone Doji - Bearish",
+                logoId: "gravestone-doji"
+            },
+            hammer_bullish: {
+                name: "Hammer - Bullish",
+                logoId: "hammer"
+            },
+            hanging_man_bearish: {
+                name: "Hanging Man - Bearish",
+                logoId: "hanging-man"
+            },
+            harami_bearish: {
+                name: "Harami - Bearish",
+                logoId: "bearish-harami"
+            },
+            harami_bullish: {
+                name: "Harami - Bullish",
+                logoId: "bullish-harami"
+            },
+            harami_cross_bearish: {
+                name: "Harami Cross - Bearish",
+                logoId: "harami-cross-bearish"
+            },
+            harami_cross_bullish: {
+                name: "Harami Cross - Bullish",
+                logoId: "harami-cross-bullish"
+            },
+            inverted_hammer_bullish: {
+                name: "Inverted Hammer - Bullish",
+                logoId: "inverted-hammer"
+            },
+            kicking_bearish: {
+                name: "Kicking - Bearish",
+                logoId: "kicking-bearish"
+            },
+            kicking_bullish: {
+                name: "Kicking - Bullish",
+                logoId: "kicking-bullish"
+            },
+            long_lower_shadow_bullish: {
+                name: "Long Lower Shadow - Bullish",
+                logoId: "long-lower-shadow"
+            },
+            long_upper_shadow_bearish: {
+                name: "Long Upper Shadow - Bearish",
+                logoId: "long-upper-shadow"
+            },
+            marubozu_black_bearish: {
+                name: "Marubozu Black - Bearish",
+                logoId: "marubozu-black"
+            },
+            marubozu_white_bullish: {
+                name: "Marubozu White - Bullish",
+                logoId: "marubozu-white"
+            },
+            morning_doji_star_bullish: {
+                name: "Morning Doji Star - Bullish",
+                logoId: "morning-doji-star-bullish"
+            },
+            morning_star_bullish: {
+                name: "Morning Star - Bullish",
+                logoId: "morning-star"
+            },
+            on_neck_bearish: {
+                name: "On Neck - Bearish",
+                logoId: "on-neck-bearish"
+            },
+            piercing_bullish: {
+                name: "Piercing - Bullish",
+                logoId: "piercing-bullish"
+            },
+            rising_three_methods_bullish: {
+                name: "Rising Three Methods - Bullish",
+                logoId: "rising-three-methods-bullish"
+            },
+            rising_window_bullish: {
+                name: "Rising Window - Bullish",
+                logoId: "rising-window-bullish"
+            },
+            shooting_star_bearish: {
+                name: "Shooting Star - Bearish",
+                logoId: "shooting-star"
+            },
+            spinning_top_black: {
+                name: "Spinning Top Black",
+                logoId: "spinning-top-black"
+            },
+            spinning_top_white: {
+                name: "Spinning Top White",
+                logoId: "spinning-top-white"
+            },
+            three_black_crows_bearish: {
+                name: "Three Black Crows - Bearish",
+                logoId: "three-black-crows"
+            },
+            three_white_soldiers_bullish: {
+                name: "Three White Soldiers - Bullish",
+                logoId: "three-white-soldiers"
+            },
+            tri_star_bearish: {
+                name: "Tri-Star - Bearish",
+                logoId: "tri-star-bearish"
+            },
+            tri_star_bullish: {
+                name: "Tri-Star - Bullish",
+                logoId: "tri-star-bullish"
+            },
+            tweezer_bottom_bullish: {
+                name: "Tweezer Bottom - Bullish",
+                logoId: "tweezer-bottom-bullish"
+            },
+            tweezer_top_bearish: {
+                name: "Tweezer Top - Bearish",
+                logoId: "tweezer-top-bearish"
+            },
+            upside_tasuki_gap_bullish: {
+                name: "Upside Tasuki Gap - Bullish",
+                logoId: "upside-tasuki-gap-bullish"
+            }
